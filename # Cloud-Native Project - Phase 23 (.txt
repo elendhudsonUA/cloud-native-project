@@ -1,0 +1,12 @@
+# Cloud-Native Project - Phase 2/3 (partial)
+
+Services: config server, Eureka, API gateway, licensing, organization, Postgres, Kafka, Zipkin.
+
+Run:
+1. Build each service: mvn clean package dockerfile:build -DskipTests
+2. cd docker && docker compose up -d
+3. Eureka: http://localhost:8070
+4. Test via gateway: http://localhost:8072/organization/v1/organization/e6a625cc-718b-48c2-ac76-1dfdff9a531e
+
+Done: service discovery, gateway routing, config server, Docker deployment, OAuth2/JWT auth service (code in Assignment 12-2).
+Not done yet: user registration, password reminder, stress test, cloud deployment.
